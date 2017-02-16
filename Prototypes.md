@@ -1,9 +1,9 @@
 [Add picture with prototypes]
 
 
-vorhut's Prototypes
+vorhut's(Brandon) Prototypes
 
-http://imgur.com/a/Fq6jg
+http://imgur.com/a/LEf0f
 
 cascadeth's Prototypes
 
