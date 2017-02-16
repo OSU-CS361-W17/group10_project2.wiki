@@ -1,11 +1,11 @@
 [Add picture with prototypes]
 
 
-Brandon's Prototypes
+vorhut's Prototypes
 
 http://imgur.com/a/Fq6jg
 
-Max's Prototypes
+cascadeth's Prototypes
 
 http://imgur.com/qNmqPz8
 
