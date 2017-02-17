@@ -9,7 +9,7 @@ cascadeth's(Max) Prototypes
 
 http://imgur.com/a/pzPay
 
-beaversoft16 (Nathan)'s Prototypes
+beaversoft16 (Nath.)'s Prototypes
 
 http://i.imgur.com/gR9l5kv.jpg
 
