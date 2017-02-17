@@ -5,7 +5,7 @@ vorhut's(Brandon) Prototypes
 
 http://imgur.com/a/LEf0f
 
-cascadeth's Prototypes
+cascadeth's(Max) Prototypes
 
 http://imgur.com/a/pzPay
 
