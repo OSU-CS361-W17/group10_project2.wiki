@@ -11,6 +11,6 @@ http://imgur.com/a/pzPay
 
 beaversoft16 (Nathan)'s Prototypes
 
-See image "battleship-prototypes-beaversoft16.JPG" in top-level project2 folder.
+http://i.imgur.com/gR9l5kv.jpg
 
 
