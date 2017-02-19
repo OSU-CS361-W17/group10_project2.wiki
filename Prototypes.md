@@ -3,6 +3,8 @@
 
 
 
+***
+
 ## Consolidated 3 Best Prototypes
 ### Common Theme - Horizontal
  - Across everyone's designs, we saw that each team member drew at least one "horizontal side-by-side" 
@@ -12,6 +14,7 @@
     - beaversoft's(Nathan) second design
     - livvitale's(Liv) third design
 
+***
 
 ## Initial Prototypes From Each Team Member
 ### vorhut's(Brandon) Prototypes
