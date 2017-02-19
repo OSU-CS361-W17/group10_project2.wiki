@@ -1,6 +1,6 @@
 ## Welcome to the group10_project2 wiki!
 
-### Please select from the left: 
+### Please select from the right: 
 
 Prototypes: 
  - A list of all prototypes before final design decision, and final design.  
