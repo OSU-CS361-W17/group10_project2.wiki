@@ -1,6 +1,6 @@
 ## Final Design
 
-http://imgur.com/a/mpLCb
+See here: http://imgur.com/a/Y3BTD
 
 ***
 
