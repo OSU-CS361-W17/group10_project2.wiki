@@ -1,4 +1,4 @@
-## Target Platform
+## Target Platform & Users
 
 The target platform we chose had a number of implications for the layout and styling of our battleship game. 
 
